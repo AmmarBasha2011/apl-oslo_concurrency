@@ -1,20 +1,20 @@
 {
-  "name": "oslo_concurrency",
-  "package": "oslo.concurrency",
-  "version": "1.0.0",
-  "title": "مكتبة oslo_concurrency — مكتبة oslo_concurrency للغة APL للغة APL",
-  "description": "مكتبة oslo_concurrency للغة APL. كلمات عربية للغة APL تلف حزمة oslo_concurrency.",
-  "entry": "oslo_concurrency_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "oslo.concurrency"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "oslo_concurrency"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-oslo_concurrency"
+ "name": "oslo_concurrency",
+ "package": "oslo.concurrency",
+ "version": "1.0.0",
+ "title": "مكتبة oslo_concurrency للغة APL",
+ "description": "مكتبة oslo_concurrency للغة APL. كلمات عربية للغة APL تلف حزمة oslo_concurrency.",
+ "entry": "oslo_concurrency_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "oslo.concurrency"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "oslo_concurrency"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-oslo_concurrency"
 }
