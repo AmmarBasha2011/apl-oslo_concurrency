@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة oslo_concurrency للغة APL
 
 مكتبة oslo_concurrency للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `oslo_concurrency`.
